@@ -96,5 +96,9 @@ button{
 .all{
     background-image: url(10زحىل.png);
     height: 200vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+
 
 }
