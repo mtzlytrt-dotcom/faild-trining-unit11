@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+nav{
+    display: flex;
+    background-color: beige;
+    justify-content: space-between;
+    height: 70px;
+    
+
+}
+SPAN{
+    color: rgb(202, 202, 11);
+}
+a{
+    text-decoration: none;
+    padding-right: 50px;
+    /* align-items: baseline; */
+    padding-top: 25px;
+}
+#dnav{
+    padding-top: 15px;
+}
+button{
+    background-color: orangered;
+    color: aliceblue;
+}
+#h1{
+    text-align: center;
+    color: orangered;
+    margin: auto;
+    padding-top: 40px;
+}
+p{
+    text-align: center;
+}
+section{
+    
+    height: 100vh;
+    color: aliceblue;
+    background-image: url(image/10زحىل.png);
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 300px;
+    height: 100px;
+}
+div{
+    text-align: center;
+    transition: all 1s ease;
+}
+.sdiv:hover{
+    transform: scale(1.5);
+}
+button{
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+
+
+}
+#btn{
+    padding-top: 15px;
+}
+.mo{
+    margin-top: 0%;
+}

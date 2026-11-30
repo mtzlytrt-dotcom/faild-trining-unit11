@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#btn{
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+}
+nav{
+    display: flex;
+    background-color: beige;
+    justify-content: space-between;
+    height: 40px;
+    align-items: baseline;
+    
+
+}
+span{
+    color: rgb(225, 225, 74);
+}
+
+#h1{
+    align-items: center;
+    padding-left: 20px;
+    color: aliceblue;
+
+}
+a{
+    align-items: center;
+    padding-top:10px;
+    padding-left: 20px;
+    text-decoration: none;
+    padding-top: 15px;
+    color: rgb(3, 33, 60);
+
+}
+#span{
+    display: inline-block;
+    color: yellow;
+}
+#alink{
+    text-align: center;
+    padding-top: 15px;
+    padding-right: 20px;
+}
+body{
+    background-image: url(image/task.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+a:hover{
+    color: chocolate;
+}
+#introduction{
+    text-align: center;
+    /* justify-content: center; */
+    color: bisque;
+}
+#btmn{
+    border-radius: 10px;
+    border: none;
+    background-color: crimson;
+    padding: 7px;
+    padding-top: 7px;
+
+}
+.intoduction{
+    padding-top: 80px;
+    
+}
